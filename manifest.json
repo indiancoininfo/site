@@ -7,10 +7,23 @@
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#121212",
-  "theme_color": "#121212",
+  "orientation": "any",
+  "background_color": "#1f1e1d",
+  "theme_color": "#1f1e1d",
   "categories": ["education", "reference"],
   "icons": [
+    {
+      "src": "/images/app-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/images/app-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
     {
       "src": "/images/app-icon-192.webp",
       "sizes": "192x192",
@@ -22,6 +35,72 @@
       "sizes": "512x512",
       "type": "image/webp",
       "purpose": "any"
+    },
+    {
+      "src": "/images/app-icon-maskable-512.webp",
+      "sizes": "512x512",
+      "type": "image/webp",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Commemorative Coins",
+      "short_name": "Commemorative",
+      "description": "Browse commemorative coins by denomination",
+      "url": "/commemorative.html",
+      "icons": [{ "src": "/images/app-icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Definitive Coins",
+      "short_name": "Definitive",
+      "description": "Browse definitive circulation coins by denomination",
+      "url": "/definitive.html",
+      "icons": [{ "src": "/images/app-icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Coin Sets",
+      "short_name": "Coin Sets",
+      "description": "Proof, UNC and souvenir mint sets",
+      "url": "/coin_sets.html",
+      "icons": [{ "src": "/images/app-icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Guides and Articles",
+      "short_name": "Read",
+      "description": "Collecting guides and research articles",
+      "url": "/resources.html",
+      "icons": [{ "src": "/images/app-icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/images/screenshots/home-wide.webp",
+      "sizes": "1280x720",
+      "type": "image/webp",
+      "form_factor": "wide",
+      "label": "Home page with coin search and featured coins"
+    },
+    {
+      "src": "/images/screenshots/definitive-wide.webp",
+      "sizes": "1280x720",
+      "type": "image/webp",
+      "form_factor": "wide",
+      "label": "Definitive coins by denomination"
+    },
+    {
+      "src": "/images/screenshots/home-narrow.webp",
+      "sizes": "540x960",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "Home page on mobile"
+    },
+    {
+      "src": "/images/screenshots/sets-narrow.webp",
+      "sizes": "540x960",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "Proof, UNC and souvenir coin sets"
     }
   ]
 }
