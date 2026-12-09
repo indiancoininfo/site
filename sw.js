@@ -6,7 +6,7 @@
 "use strict";
 
 // Bump VERSION to discard every cache created by an older worker.
-const VERSION = "v1";
+const VERSION = "v2";
 const SHELL_CACHE = "icp-shell-" + VERSION;
 const PAGE_CACHE = "icp-pages-" + VERSION;
 const ASSET_CACHE = "icp-assets-" + VERSION;

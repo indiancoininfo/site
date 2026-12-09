@@ -41,4 +41,3 @@ Disallow: /
 User-agent: Applebot-Extended
 Disallow: /
 
-Sitemap: https://indiancoininfo.site/sitemap.xml

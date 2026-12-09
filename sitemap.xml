@@ -82,7 +82,19 @@
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://indiancoininfo.site/set_catalog.html</loc>
+    <loc>https://indiancoininfo.site/set_catalog.html?t=proof</loc>
+    <lastmod>2026-09-30</lastmod>
+    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://indiancoininfo.site/set_catalog.html?t=unc</loc>
+    <lastmod>2026-09-30</lastmod>
+    <priority>0.8</priority>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://indiancoininfo.site/set_catalog.html?t=souvenir</loc>
     <lastmod>2026-09-30</lastmod>
     <priority>0.8</priority>
     <changefreq>weekly</changefreq>
